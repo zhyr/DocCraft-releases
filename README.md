@@ -14,15 +14,15 @@ Word、Excel、PowerPoint、PDF、OFD、EPUB 这些格式先被读成同一份�
 
 ## 下载
 
-当前版本：**1.0.33**（2026-12-08）
+当前版本：**1.0.37**（2026-12-12）
 
 系统：macOS 12 及以上，Apple 芯片（arm64）与 Intel（x86_64）通用
 
-安装包在 [Release 1.0.33](https://github.com/zhyr/DocCraft-releases/releases/tag/v1.0.33)：
+安装包在 [Release 1.0.37](https://github.com/zhyr/DocCraft-releases/releases/tag/v1.0.37)：
 
 - 文件：`DocCraft-macos-universal.zip`
-- SHA-256：`426f71357a7442c46882eabb51141d191e463608367bbfc21cc336795730b257`
-- 版本哈希：`9dddb8a1`
+- SHA-256：`4bd396fcc43ff6f0e8cbd81c8acf25b49f69ec98e2a3df8b7d0a208b36cf06cb`
+- 版本哈希：`4e85e38b`
 
 请先删除「应用程序」里的旧 DocCraft.app，再用访达双击这个 zip 解压，把解压出的 `DocCraft.app` 拖进「应用程序」。不要直接传送已经解压的 `.app`。
 
@@ -62,7 +62,7 @@ MCP 的解析和检索在本机完成。返回给 Agent 的内容是否会发往
 /Applications/DocCraft.app/Contents/MacOS/doccraft-mcp --list-tools
 ```
 
-预期版本输出为 `doccraft-mcp 1.0.33`。如果应用安装在其他位置，将配置中的 `/Applications/DocCraft.app` 替换为实际路径。
+预期版本输出为 `doccraft-mcp 1.0.37`。如果应用安装在其他位置，将配置中的 `/Applications/DocCraft.app` 替换为实际路径。
 
 不带参数运行时进入持续 stdio 服务，stdin 关闭后自动退出。日常使用时由 MCP 客户端自动启动，不需要把它作为后台服务常驻，也没有 HTTP 端口或 API Key。
 
@@ -334,21 +334,22 @@ printf '%s\n' \
 
 | 版本 | 发布日期 | 主要变化 | 安装包 |
 | --- | --- | --- | --- |
-| 1.0.33 | 2026-12-08 | 访达右键「新建 Markdown / 新建 TXT」并免弹框落盘，新建默认桌面；OFD 懒加载、外部打开置前与单实例、首次 OCR 预热；关闭标签页卡死、Markdown 预览尾部重复、跨 QPA 页数一致、设置页布局与 LLM 超时提示修复；MCP 与设置共用扫描件 OCR 开关 | [Release](https://github.com/zhyr/DocCraft-releases/releases/tag/v1.0.33) |
-| 1.0.30 | 2026-11-28 | Quick Look 覆盖 421 种内容类型，可替代 Syntax 的常见源码预览场景；任意文件进入“打开方式”候选，点文件可见，保存支持无后缀与已有后缀；PDF 两阶段加载、退出卡死与拖放 Markdown 崩溃修复 | [Release](https://github.com/zhyr/DocCraft-releases/releases/tag/v1.0.30) |
+| 1.0.37 | 2026-12-12 | 阅粒读伴页码引用解析与点击定位修复（[P6]、第 6 页、位置 6 · 点击定位等形态统一可点）；设置页打开不再卡顿、模型按服务商记忆且阅粒云默认模型改为 DocCraft；PDF→OFD 第 2 页起空白修复；高亮两种操作顺序均可高亮、双击正文改字失败先询问；文稿/演示双入口与批注编辑删除、界面文案重写 | [Release](https://github.com/zhyr/DocCraft-releases/releases/tag/v1.0.37) |
+| 1.0.33 | 2026-12-08 | 访达右键「新建 Markdown / 新建 TXT」并免弹框落盘，新建默认桌面；OFD 懒加载、外部打开置前与单实例、首次 OCR 预热；关闭标签页卡死、Markdown 预览尾部重复、跨 QPA 页数一致、设置页布局与 LLM 超时提示修复；MCP 与设置共用扫描件 OCR 开关 | — |
+| 1.0.30 | 2026-11-28 | Quick Look 覆盖 421 种内容类型，可替代 Syntax 的常见源码预览场景；任意文件进入“打开方式”候选，点文件可见，保存支持无后缀与已有后缀；PDF 两阶段加载、退出卡死与拖放 Markdown 崩溃修复 | — |
 | 1.0.29 | 2026-11-26 | 支持直接打开任意文本与代码文件并识别点文件；页面增删改整合进侧栏「页面」标签 | — |
 | 1.0.28 | 2026-11-21 | 优化页面编辑与划线性能，移除重复图章入口，内置 MCP 文档检索与写入服务 | 通用包 |
-| 1.0.27 | 2026-11-21 | 阅粒读伴：多行输入与回车发送、生成中提示与停止、重新生成、对话气泡布局；修复清空对话时的崩溃 | [Release](https://github.com/zhyr/DocCraft-releases/releases/tag/v1.0.27) |
-| 1.0.24 | 2026-10-17 | 通用安装包，支持 macOS 12 及以上的 Intel 与 Apple 芯片 | [Release](https://github.com/zhyr/DocCraft-releases/releases/tag/v1.0.24) |
+| 1.0.27 | 2026-11-21 | 阅粒读伴：多行输入与回车发送、生成中提示与停止、重新生成、对话气泡布局；修复清空对话时的崩溃 | — |
+| 1.0.24 | 2026-10-17 | 通用安装包，支持 macOS 12 及以上的 Intel 与 Apple 芯片 | — |
 | 1.0.9 | 2026-10-18 | 阅读召回按页送出命中段落 | — |
-| 1.0.8 | 2026-10-17 | 阅粒读伴与安装修复 | [Release](https://github.com/zhyr/DocCraft-releases/releases/tag/v1.0.8) |
+| 1.0.8 | 2026-10-17 | 阅粒读伴与安装修复 | — |
 | 1.0.7 | 2026-10-17 | 体验修复 | — |
 | 1.0.6 | 2026-10-17 | 体验修复 | — |
 | 1.0.5 | 2026-10-15 | 文本编辑与导航 | — |
-| 1.0.4 | 2026-10-14 | 应用图标可选择颜色 | [Release](https://github.com/zhyr/DocCraft-releases/releases/tag/v1.0.4) |
-| 1.0.3 | 2026-10-13 | 窗口顶部与导航 | [Release](https://github.com/zhyr/DocCraft-releases/releases/tag/v1.0.3) |
-| 1.0.2 | 2026-10-13 | 页眉与页脚设置、窗口行为 | [Release](https://github.com/zhyr/DocCraft-releases/releases/tag/v1.0.2) |
-| 1.0.1 | 2026-10-13 | 阅读助手首个公开安装包 | [Release](https://github.com/zhyr/DocCraft-releases/releases/tag/v1.0.1) |
+| 1.0.4 | 2026-10-14 | 应用图标可选择颜色 | — |
+| 1.0.3 | 2026-10-13 | 窗口顶部与导航 | — |
+| 1.0.2 | 2026-10-13 | 页眉与页脚设置、窗口行为 | — |
+| 1.0.1 | 2026-10-13 | 阅读助手首个公开安装包 | — |
 
 ## 能做什么
 
@@ -382,7 +383,7 @@ Word、幻灯片和表格的内容编辑不在 DocCraft 里完成。版式编辑
 - OFD：自研 ZIP 与 XML 读写，国密 SM3/SM2 自行实现签名，不依赖 OpenSSL
 - 文档格式：Markdown、Word、Excel、PowerPoint、ODF、UOF、EPUB、MHTML、LaTeX、VSDX 等由自研解析器转换；WPS 与旧版二进制在没有原生解析时才调用本机 LibreOffice
 - 打包：universal2（arm64 + x86_64），最低 macOS 12；Developer ID 签名并通过 Apple 公证、装订票据
-- 测试：CTest 回归套件，当前 33 项
+- 测试：CTest 回归套件，当前 45 项
 
 C++ 与桌面端的人本来就少，所以参与门槛主要不在语言，而在是否愿意读代码、按现有约定改动。
 
