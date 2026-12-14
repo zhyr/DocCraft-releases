@@ -21,9 +21,9 @@ Word、Excel、PowerPoint、PDF、OFD、EPUB 这些格式先被读成同一份�
 安装包在 [Release 1.0.37](https://github.com/zhyr/DocCraft-releases/releases/tag/v1.0.37)：
 
 - 文件：`DocCraft-macos-universal.zip`
-- 大小：46,389,411 字节（约 44.2 MB）
-- SHA-256：`74f43b13c1beb3ef71e93206a29b4cc2ff4264457915f00a13f9cb9a99d70185`
-- 版本哈希：`2dd28aa0`
+- 大小：46,415,324 字节（约 44.3 MB）
+- SHA-256：`f5d1f5dc862729bd3cf60e7707be015c109b0fc61080577415c2313c0e6c87b7`
+- 版本哈希：`2d1595de`
 
 请先删除「应用程序」里的旧 DocCraft.app，再用访达双击这个 zip 解压，把解压出的 `DocCraft.app` 拖进「应用程序」。不要直接传送已经解压的 `.app`。
 
