@@ -14,16 +14,16 @@ Word、Excel、PowerPoint、PDF、OFD、EPUB 这些格式先被读成同一份�
 
 ## 下载
 
-当前版本：**1.0.37**（2026-12-12）
+当前版本：**1.0.38**（2026-12-15）
 
 系统：macOS 12 及以上，Apple 芯片（arm64）与 Intel（x86_64）通用
 
-安装包在 [Release 1.0.37](https://github.com/zhyr/DocCraft-releases/releases/tag/v1.0.37)：
+安装包在 [Release 1.0.38](https://github.com/zhyr/DocCraft-releases/releases/tag/v1.0.38)：
 
 - 文件：`DocCraft-macos-universal.zip`
-- 大小：46,415,324 字节（约 44.3 MB）
-- SHA-256：`f5d1f5dc862729bd3cf60e7707be015c109b0fc61080577415c2313c0e6c87b7`
-- 版本哈希：`2d1595de`
+- 大小：46,449,423 字节（约 44.3 MB）
+- SHA-256：`dc9b5bee3361ccb1e432efc17866b7b5d1f745a6d23a9306d5be9c2fb8becd3e`
+- 版本哈希：`4287161c`
 
 请先删除「应用程序」里的旧 DocCraft.app，再用访达双击这个 zip 解压，把解压出的 `DocCraft.app` 拖进「应用程序」。不要直接传送已经解压的 `.app`。
 
@@ -63,7 +63,7 @@ MCP 的解析和检索在本机完成。返回给 Agent 的内容是否会发往
 /Applications/DocCraft.app/Contents/MacOS/doccraft-mcp --list-tools
 ```
 
-预期版本输出为 `doccraft-mcp 1.0.37`。如果应用安装在其他位置，将配置中的 `/Applications/DocCraft.app` 替换为实际路径。
+预期版本输出为 `doccraft-mcp 1.0.38`。如果应用安装在其他位置，将配置中的 `/Applications/DocCraft.app` 替换为实际路径。
 
 不带参数运行时进入持续 stdio 服务，stdin 关闭后自动退出。日常使用时由 MCP 客户端自动启动，不需要把它作为后台服务常驻，也没有 HTTP 端口或 API Key。
 
@@ -335,7 +335,8 @@ printf '%s\n' \
 
 | 版本 | 发布日期 | 主要变化 | 安装包 |
 | --- | --- | --- | --- |
-| 1.0.37 | 2026-12-12 | 阅粒读伴页码引用解析与点击定位修复（[P6]、第 6 页、位置 6 · 点击定位等形态统一可点）；设置页打开不再卡顿、模型按服务商记忆且阅粒云默认模型改为 DocCraft；PDF→OFD 第 2 页起空白修复；高亮两种操作顺序均可高亮、双击正文改字失败先询问；文稿/演示双入口与批注编辑删除、界面文案重写 | [Release](https://github.com/zhyr/DocCraft-releases/releases/tag/v1.0.37) |
+| 1.0.38 | 2026-12-15 | 侧栏文件列表支持重命名与多选「在 Finder 中显示」，重命名后已打开标签与最近文件同步新路径；Markdown 预览回车新建段落可正确写回源码且自动保存不重复插入、输入法组合不被打断；文稿/演示入口改为导航栏图标与视图菜单切换；修复翻译文件 & 二次转义导致的「设置(amp;S)」等菜单文案错误 | [Release](https://github.com/zhyr/DocCraft-releases/releases/tag/v1.0.38) |
+| 1.0.37 | 2026-12-12 | 阅粒读伴页码引用解析与点击定位修复（[P6]、第 6 页、位置 6 · 点击定位等形态统一可点）；设置页打开不再卡顿、模型按服务商记忆且阅粒云默认模型改为 DocCraft；PDF→OFD 第 2 页起空白修复；高亮两种操作顺序均可高亮、双击正文改字失败先询问；文稿/演示双入口与批注编辑删除、界面文案重写 | — |
 | 1.0.33 | 2026-12-08 | 访达右键「新建 Markdown / 新建 TXT」并免弹框落盘，新建默认桌面；OFD 懒加载、外部打开置前与单实例、首次 OCR 预热；关闭标签页卡死、Markdown 预览尾部重复、跨 QPA 页数一致、设置页布局与 LLM 超时提示修复；MCP 与设置共用扫描件 OCR 开关 | — |
 | 1.0.30 | 2026-11-28 | Quick Look 覆盖 421 种内容类型，可替代 Syntax 的常见源码预览场景；任意文件进入“打开方式”候选，点文件可见，保存支持无后缀与已有后缀；PDF 两阶段加载、退出卡死与拖放 Markdown 崩溃修复 | — |
 | 1.0.29 | 2026-11-26 | 支持直接打开任意文本与代码文件并识别点文件；页面增删改整合进侧栏「页面」标签 | — |
